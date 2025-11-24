@@ -1,0 +1,416 @@
+{
+    "figures": [
+        {
+            "box": [
+                13,
+                8,
+                4032,
+                2268
+            ],
+            "direction": "horizontal",
+            "order": 0,
+            "paragraphs": [
+                {
+                    "box": [
+                        1600,
+                        278,
+                        2422,
+                        897
+                    ],
+                    "contents": "NOTICE!",
+                    "direction": "horizontal",
+                    "order": 0,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1567,
+                        402,
+                        2606,
+                        1203
+                    ],
+                    "contents": "テラス席は地域猫にちも利用します",
+                    "direction": "horizontal",
+                    "order": 1,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1688,
+                        513,
+                        2664,
+                        1294
+                    ],
+                    "contents": "アレルギー等の方はざ注意ください。",
+                    "direction": "horizontal",
+                    "order": 2,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2058,
+                        553,
+                        2841,
+                        1180
+                    ],
+                    "contents": "食べ物は猫にとって青なので",
+                    "direction": "horizontal",
+                    "order": 3,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1923,
+                        1397,
+                        2883,
+                        2208
+                    ],
+                    "contents": "白いよく鳴く猫がチビを",
+                    "direction": "horizontal",
+                    "order": 4,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2613,
+                        1519,
+                        2919,
+                        1806
+                    ],
+                    "contents": "CHIBI",
+                    "direction": "horizontal",
+                    "order": 5,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2101,
+                        838,
+                        3097,
+                        1678
+                    ],
+                    "contents": "フロントでのご注文を先にお願いします",
+                    "direction": "horizontal",
+                    "order": 6,
+                    "role": null
+                },
+                {
+                    "box": [
+                        2762,
+                        769,
+                        3657,
+                        1539
+                    ],
+                    "contents": "ずっと寝てる猫がたぬきです",
+                    "direction": "horizontal",
+                    "order": 7,
+                    "role": null
+                },
+                {
+                    "box": [
+                        3357,
+                        966,
+                        3646,
+                        1236
+                    ],
+                    "contents": "TANUKI",
+                    "direction": "horizontal",
+                    "order": 8,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1842,
+                        619,
+                        2943,
+                        1517
+                    ],
+                    "contents": "食ベカスやゴミの放置はご遠慮ください!",
+                    "direction": "horizontal",
+                    "order": 9,
+                    "role": null
+                },
+                {
+                    "box": [
+                        1983,
+                        808,
+                        2943,
+                        1592
+                    ],
+                    "contents": "宿泊者様以外のお席のご利用は",
+                    "direction": "horizontal",
+                    "order": 10,
+                    "role": null
+                }
+            ]
+        }
+    ],
+    "paragraphs": [],
+    "tables": [],
+    "words": [
+        {
+            "content": "CHIBI",
+            "det_score": 0.6698165530395961,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2613,
+                    1727
+                ],
+                [
+                    2851,
+                    1519
+                ],
+                [
+                    2919,
+                    1597
+                ],
+                [
+                    2681,
+                    1806
+                ]
+            ],
+            "rec_score": 0.9868993163108826
+        },
+        {
+            "content": "白いよく鳴く猫がチビを",
+            "det_score": 0.6781616410275898,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1923,
+                    2088
+                ],
+                [
+                    2788,
+                    1397
+                ],
+                [
+                    2883,
+                    1516
+                ],
+                [
+                    2018,
+                    2208
+                ]
+            ],
+            "rec_score": 0.16391602158546448
+        },
+        {
+            "content": "TANUKI",
+            "det_score": 0.7389866913173108,
+            "direction": "horizontal",
+            "points": [
+                [
+                    3357,
+                    1170
+                ],
+                [
+                    3588,
+                    966
+                ],
+                [
+                    3646,
+                    1032
+                ],
+                [
+                    3415,
+                    1236
+                ]
+            ],
+            "rec_score": 0.9509928822517395
+        },
+        {
+            "content": "フロントでのご注文を先にお願いします",
+            "det_score": 0.7448337613132493,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2101,
+                    1599
+                ],
+                [
+                    3033,
+                    838
+                ],
+                [
+                    3097,
+                    917
+                ],
+                [
+                    2166,
+                    1678
+                ]
+            ],
+            "rec_score": 0.9983853697776794
+        },
+        {
+            "content": "宿泊者様以外のお席のご利用は",
+            "det_score": 0.7433142863961844,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1983,
+                    1499
+                ],
+                [
+                    2872,
+                    808
+                ],
+                [
+                    2943,
+                    901
+                ],
+                [
+                    2054,
+                    1592
+                ]
+            ],
+            "rec_score": 0.9188281893730164
+        },
+        {
+            "content": "ずっと寝てる猫がたぬきです",
+            "det_score": 0.6962926769189802,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2762,
+                    1418
+                ],
+                [
+                    3558,
+                    769
+                ],
+                [
+                    3657,
+                    891
+                ],
+                [
+                    2860,
+                    1539
+                ]
+            ],
+            "rec_score": 0.9645692110061646
+        },
+        {
+            "content": "食ベカスやゴミの放置はご遠慮ください!",
+            "det_score": 0.6707074083441321,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1842,
+                    1420
+                ],
+                [
+                    2869,
+                    619
+                ],
+                [
+                    2943,
+                    716
+                ],
+                [
+                    1917,
+                    1517
+                ]
+            ],
+            "rec_score": 0.2309918850660324
+        },
+        {
+            "content": "アレルギー等の方はざ注意ください。",
+            "det_score": 0.7091631035189601,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1688,
+                    1186
+                ],
+                [
+                    2584,
+                    513
+                ],
+                [
+                    2664,
+                    621
+                ],
+                [
+                    1768,
+                    1294
+                ]
+            ],
+            "rec_score": 0.97788405418396
+        },
+        {
+            "content": "食べ物は猫にとって青なので",
+            "det_score": 0.6537258368623503,
+            "direction": "horizontal",
+            "points": [
+                [
+                    2058,
+                    1079
+                ],
+                [
+                    2767,
+                    553
+                ],
+                [
+                    2841,
+                    653
+                ],
+                [
+                    2132,
+                    1180
+                ]
+            ],
+            "rec_score": 0.9165645837783813
+        },
+        {
+            "content": "テラス席は地域猫にちも利用します",
+            "det_score": 0.7298234264892566,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1567,
+                    1111
+                ],
+                [
+                    2539,
+                    402
+                ],
+                [
+                    2606,
+                    494
+                ],
+                [
+                    1634,
+                    1203
+                ]
+            ],
+            "rec_score": 0.9707788825035095
+        },
+        {
+            "content": "NOTICE!",
+            "det_score": 0.6738365405567541,
+            "direction": "horizontal",
+            "points": [
+                [
+                    1600,
+                    687
+                ],
+                [
+                    2301,
+                    278
+                ],
+                [
+                    2422,
+                    488
+                ],
+                [
+                    1721,
+                    897
+                ]
+            ],
+            "rec_score": 0.9783574938774109
+        }
+    ]
+}

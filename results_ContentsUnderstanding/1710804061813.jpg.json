@@ -1,0 +1,942 @@
+{
+	"id": "54101e07-3c93-4677-95ae-e16a23f63248",
+	"status": "Succeeded",
+	"result": {
+		"analyzerId": "prebuilt-layout",
+		"apiVersion": "2025-11-01",
+		"createdAt": "2025-11-24T02:55:12Z",
+		"warnings": [],
+		"contents": [
+			{
+				"path": "input1",
+				"markdown": "880\n\nカモツル\n\n+賀茂鶴 純米 広島錦\n\n幼の酒米、広島錦を使用。\n穏やかさの中に華やかさを感じ、甘みやれらかで\nふくよかに口中に広がる。\n\n西条(広島)+2 ¥980-\n\nデワザクラ\n\n一出羽桜 呤釀 桜花\n\nフルーティで、草やんかな哈醸香とふくよかな味わい。\n\n구\n\n一\n\nアスナ\n",
+				"kind": "document",
+				"startPageNumber": 1,
+				"endPageNumber": 1,
+				"unit": "pixel",
+				"pages": [
+					{
+						"pageNumber": 1,
+						"angle": 1.532302,
+						"width": 1477,
+						"height": 1108,
+						"spans": [
+							{
+								"offset": 0,
+								"length": 146
+							}
+						],
+						"words": [
+							{
+								"content": "880",
+								"span": {
+									"offset": 0,
+									"length": 3
+								},
+								"confidence": 0.96,
+								"source": "D(1,1178,0,1428,31,1415,140,1167,102)"
+							},
+							{
+								"content": "カモ",
+								"span": {
+									"offset": 5,
+									"length": 2
+								},
+								"confidence": 0.188,
+								"source": "D(1,365,45,500,63,493,121,359,104)"
+							},
+							{
+								"content": "ツル",
+								"span": {
+									"offset": 7,
+									"length": 2
+								},
+								"confidence": 0.254,
+								"source": "D(1,510,65,647,87,640,142,503,122)"
+							},
+							{
+								"content": "+",
+								"span": {
+									"offset": 11,
+									"length": 1
+								},
+								"confidence": 0.193,
+								"source": "D(1,150,85,263,97,247,273,130,259)"
+							},
+							{
+								"content": "賀茂",
+								"span": {
+									"offset": 12,
+									"length": 2
+								},
+								"confidence": 0.716,
+								"source": "D(1,255,96,563,135,553,305,239,271)"
+							},
+							{
+								"content": "鶴",
+								"span": {
+									"offset": 14,
+									"length": 1
+								},
+								"confidence": 0.934,
+								"source": "D(1,573,136,721,152,711,321,564,307)"
+							},
+							{
+								"content": "純",
+								"span": {
+									"offset": 16,
+									"length": 1
+								},
+								"confidence": 0.937,
+								"source": "D(1,771,162,888,185,881,342,763,326)"
+							},
+							{
+								"content": "米",
+								"span": {
+									"offset": 17,
+									"length": 1
+								},
+								"confidence": 0.928,
+								"source": "D(1,888,185,986,200,980,353,881,342)"
+							},
+							{
+								"content": "広島",
+								"span": {
+									"offset": 19,
+									"length": 2
+								},
+								"confidence": 0.88,
+								"source": "D(1,1005,202,1160,225,1151,375,998,355)"
+							},
+							{
+								"content": "錦",
+								"span": {
+									"offset": 21,
+									"length": 1
+								},
+								"confidence": 0.893,
+								"source": "D(1,1138,223,1261,239,1249,385,1130,372)"
+							},
+							{
+								"content": "幼",
+								"span": {
+									"offset": 24,
+									"length": 1
+								},
+								"confidence": 0.4,
+								"source": "D(1,292,315,379,325,369,421,283,412)"
+							},
+							{
+								"content": "の",
+								"span": {
+									"offset": 25,
+									"length": 1
+								},
+								"confidence": 0.949,
+								"source": "D(1,379,325,452,334,442,429,369,421)"
+							},
+							{
+								"content": "酒",
+								"span": {
+									"offset": 26,
+									"length": 1
+								},
+								"confidence": 0.931,
+								"source": "D(1,447,333,529,343,520,438,438,429)"
+							},
+							{
+								"content": "米",
+								"span": {
+									"offset": 27,
+									"length": 1
+								},
+								"confidence": 0.955,
+								"source": "D(1,526,342,600,351,592,445,517,437)"
+							},
+							{
+								"content": "、",
+								"span": {
+									"offset": 28,
+									"length": 1
+								},
+								"confidence": 0.4,
+								"source": "D(1,605,351,626,354,618,448,596,446)"
+							},
+							{
+								"content": "広島",
+								"span": {
+									"offset": 29,
+									"length": 2
+								},
+								"confidence": 0.963,
+								"source": "D(1,636,355,764,369,756,463,627,449)"
+							},
+							{
+								"content": "錦",
+								"span": {
+									"offset": 31,
+									"length": 1
+								},
+								"confidence": 0.934,
+								"source": "D(1,752,368,835,377,827,470,744,462)"
+							},
+							{
+								"content": "を",
+								"span": {
+									"offset": 32,
+									"length": 1
+								},
+								"confidence": 0.999,
+								"source": "D(1,842,378,885,383,877,476,834,471)"
+							},
+							{
+								"content": "使用",
+								"span": {
+									"offset": 33,
+									"length": 2
+								},
+								"confidence": 0.794,
+								"source": "D(1,883,382,999,395,992,488,876,476)"
+							},
+							{
+								"content": "。",
+								"span": {
+									"offset": 35,
+									"length": 1
+								},
+								"confidence": 0.995,
+								"source": "D(1,1006,396,1035,399,1028,491,998,488)"
+							},
+							{
+								"content": "穏やか",
+								"span": {
+									"offset": 37,
+									"length": 3
+								},
+								"confidence": 0.878,
+								"source": "D(1,240,419,451,440,441,531,229,514)"
+							},
+							{
+								"content": "さ",
+								"span": {
+									"offset": 40,
+									"length": 1
+								},
+								"confidence": 0.978,
+								"source": "D(1,454,441,496,445,486,535,444,532)"
+							},
+							{
+								"content": "の",
+								"span": {
+									"offset": 41,
+									"length": 1
+								},
+								"confidence": 0.982,
+								"source": "D(1,493,444,551,450,541,539,483,535)"
+							},
+							{
+								"content": "中",
+								"span": {
+									"offset": 42,
+									"length": 1
+								},
+								"confidence": 0.979,
+								"source": "D(1,559,451,609,456,599,544,548,540)"
+							},
+							{
+								"content": "に",
+								"span": {
+									"offset": 43,
+									"length": 1
+								},
+								"confidence": 0.961,
+								"source": "D(1,614,457,660,461,650,549,604,544)"
+							},
+							{
+								"content": "華やかさ",
+								"span": {
+									"offset": 44,
+									"length": 4
+								},
+								"confidence": 0.531,
+								"source": "D(1,660,461,855,480,846,566,650,549)"
+							},
+							{
+								"content": "を",
+								"span": {
+									"offset": 48,
+									"length": 1
+								},
+								"confidence": 0.993,
+								"source": "D(1,861,481,903,485,894,570,852,567)"
+							},
+							{
+								"content": "感じ",
+								"span": {
+									"offset": 49,
+									"length": 2
+								},
+								"confidence": 0.985,
+								"source": "D(1,904,485,1011,495,1003,580,895,571)"
+							},
+							{
+								"content": "、",
+								"span": {
+									"offset": 51,
+									"length": 1
+								},
+								"confidence": 0.877,
+								"source": "D(1,1006,494,1025,496,1016,582,997,580)"
+							},
+							{
+								"content": "甘み",
+								"span": {
+									"offset": 52,
+									"length": 2
+								},
+								"confidence": 0.941,
+								"source": "D(1,1040,498,1134,506,1126,593,1031,583)"
+							},
+							{
+								"content": "や",
+								"span": {
+									"offset": 54,
+									"length": 1
+								},
+								"confidence": 0.716,
+								"source": "D(1,1129,506,1181,511,1173,597,1121,592)"
+							},
+							{
+								"content": "れ",
+								"span": {
+									"offset": 55,
+									"length": 1
+								},
+								"confidence": 0.57,
+								"source": "D(1,1177,510,1223,515,1215,602,1169,597)"
+							},
+							{
+								"content": "ら",
+								"span": {
+									"offset": 56,
+									"length": 1
+								},
+								"confidence": 0.716,
+								"source": "D(1,1220,515,1260,518,1253,605,1212,601)"
+							},
+							{
+								"content": "か",
+								"span": {
+									"offset": 57,
+									"length": 1
+								},
+								"confidence": 0.84,
+								"source": "D(1,1262,518,1307,523,1299,610,1254,605)"
+							},
+							{
+								"content": "で",
+								"span": {
+									"offset": 58,
+									"length": 1
+								},
+								"confidence": 0.946,
+								"source": "D(1,1305,522,1360,528,1353,615,1298,610)"
+							},
+							{
+								"content": "ふくよか",
+								"span": {
+									"offset": 60,
+									"length": 4
+								},
+								"confidence": 0.716,
+								"source": "D(1,234,536,458,546,453,626,229,615)"
+							},
+							{
+								"content": "に",
+								"span": {
+									"offset": 64,
+									"length": 1
+								},
+								"confidence": 0.878,
+								"source": "D(1,459,546,519,550,514,629,454,626)"
+							},
+							{
+								"content": "口中",
+								"span": {
+									"offset": 65,
+									"length": 2
+								},
+								"confidence": 0.307,
+								"source": "D(1,518,550,614,555,608,634,512,629)"
+							},
+							{
+								"content": "に",
+								"span": {
+									"offset": 67,
+									"length": 1
+								},
+								"confidence": 0.937,
+								"source": "D(1,612,555,662,558,656,637,606,634)"
+							},
+							{
+								"content": "広がる",
+								"span": {
+									"offset": 68,
+									"length": 3
+								},
+								"confidence": 0.986,
+								"source": "D(1,657,558,815,568,808,646,651,637)"
+							},
+							{
+								"content": "。",
+								"span": {
+									"offset": 71,
+									"length": 1
+								},
+								"confidence": 0.996,
+								"source": "D(1,811,567,838,569,832,648,804,646)"
+							},
+							{
+								"content": "西条",
+								"span": {
+									"offset": 74,
+									"length": 2
+								},
+								"confidence": 0.929,
+								"source": "D(1,228,658,430,664,424,781,221,773)"
+							},
+							{
+								"content": "(",
+								"span": {
+									"offset": 76,
+									"length": 1
+								},
+								"confidence": 0.999,
+								"source": "D(1,444,664,495,666,489,784,438,782)"
+							},
+							{
+								"content": "広島",
+								"span": {
+									"offset": 77,
+									"length": 2
+								},
+								"confidence": 0.984,
+								"source": "D(1,477,665,647,670,641,790,471,783)"
+							},
+							{
+								"content": ")",
+								"span": {
+									"offset": 79,
+									"length": 1
+								},
+								"confidence": 0.999,
+								"source": "D(1,641,669,688,670,682,791,635,789)"
+							},
+							{
+								"content": "+",
+								"span": {
+									"offset": 80,
+									"length": 1
+								},
+								"confidence": 0.991,
+								"source": "D(1,753,672,806,673,800,795,747,793)"
+							},
+							{
+								"content": "2",
+								"span": {
+									"offset": 81,
+									"length": 1
+								},
+								"confidence": 0.967,
+								"source": "D(1,806,673,882,675,876,798,800,795)"
+							},
+							{
+								"content": "¥",
+								"span": {
+									"offset": 83,
+									"length": 1
+								},
+								"confidence": 0.914,
+								"source": "D(1,947,676,1054,678,1048,804,941,800)"
+							},
+							{
+								"content": "980",
+								"span": {
+									"offset": 84,
+									"length": 3
+								},
+								"confidence": 0.92,
+								"source": "D(1,1056,678,1273,681,1266,810,1050,804)"
+							},
+							{
+								"content": "-",
+								"span": {
+									"offset": 87,
+									"length": 1
+								},
+								"confidence": 0.94,
+								"source": "D(1,1256,681,1308,682,1301,811,1250,810)"
+							},
+							{
+								"content": "デ",
+								"span": {
+									"offset": 90,
+									"length": 1
+								},
+								"confidence": 0.239,
+								"source": "D(1,253,811,316,812,311,874,248,873)"
+							},
+							{
+								"content": "ワザ",
+								"span": {
+									"offset": 91,
+									"length": 2
+								},
+								"confidence": 0.278,
+								"source": "D(1,312,812,424,815,418,876,307,874)"
+							},
+							{
+								"content": "クラ",
+								"span": {
+									"offset": 93,
+									"length": 2
+								},
+								"confidence": 0.339,
+								"source": "D(1,411,815,501,818,495,878,406,876)"
+							},
+							{
+								"content": "一",
+								"span": {
+									"offset": 97,
+									"length": 1
+								},
+								"confidence": 0.199,
+								"source": "D(1,105,872,188,872,186,1027,102,1027)"
+							},
+							{
+								"content": "出羽",
+								"span": {
+									"offset": 98,
+									"length": 2
+								},
+								"confidence": 0.898,
+								"source": "D(1,191,872,489,874,487,1027,188,1027)"
+							},
+							{
+								"content": "桜",
+								"span": {
+									"offset": 100,
+									"length": 1
+								},
+								"confidence": 0.934,
+								"source": "D(1,494,874,656,878,654,1026,492,1027)"
+							},
+							{
+								"content": "呤",
+								"span": {
+									"offset": 102,
+									"length": 1
+								},
+								"confidence": 0.796,
+								"source": "D(1,695,879,810,882,808,1026,693,1026)"
+							},
+							{
+								"content": "釀",
+								"span": {
+									"offset": 103,
+									"length": 1
+								},
+								"confidence": 0.854,
+								"source": "D(1,793,881,915,886,913,1026,791,1026)"
+							},
+							{
+								"content": "桜花",
+								"span": {
+									"offset": 105,
+									"length": 2
+								},
+								"confidence": 0.942,
+								"source": "D(1,925,887,1123,895,1121,1025,923,1026)"
+							},
+							{
+								"content": "フルーティ",
+								"span": {
+									"offset": 109,
+									"length": 5
+								},
+								"confidence": 0.716,
+								"source": "D(1,235,1046,438,1041,438,1106,235,1107)"
+							},
+							{
+								"content": "で",
+								"span": {
+									"offset": 114,
+									"length": 1
+								},
+								"confidence": 0.98,
+								"source": "D(1,444,1041,492,1040,493,1105,444,1106)"
+							},
+							{
+								"content": "、",
+								"span": {
+									"offset": 115,
+									"length": 1
+								},
+								"confidence": 0.531,
+								"source": "D(1,471,1041,498,1040,498,1105,471,1106)"
+							},
+							{
+								"content": "草",
+								"span": {
+									"offset": 116,
+									"length": 1
+								},
+								"confidence": 0.531,
+								"source": "D(1,505,1040,570,1038,570,1105,506,1105)"
+							},
+							{
+								"content": "やん",
+								"span": {
+									"offset": 117,
+									"length": 2
+								},
+								"confidence": 0.361,
+								"source": "D(1,552,1039,624,1038,624,1104,553,1105)"
+							},
+							{
+								"content": "かな",
+								"span": {
+									"offset": 119,
+									"length": 2
+								},
+								"confidence": 0.862,
+								"source": "D(1,604,1038,699,1037,699,1104,605,1104)"
+							},
+							{
+								"content": "哈",
+								"span": {
+									"offset": 121,
+									"length": 1
+								},
+								"confidence": 0.523,
+								"source": "D(1,700,1037,759,1036,759,1103,700,1104)"
+							},
+							{
+								"content": "醸",
+								"span": {
+									"offset": 122,
+									"length": 1
+								},
+								"confidence": 0.721,
+								"source": "D(1,741,1036,816,1036,817,1103,742,1103)"
+							},
+							{
+								"content": "香",
+								"span": {
+									"offset": 123,
+									"length": 1
+								},
+								"confidence": 0.868,
+								"source": "D(1,805,1036,859,1035,859,1103,806,1103)"
+							},
+							{
+								"content": "と",
+								"span": {
+									"offset": 124,
+									"length": 1
+								},
+								"confidence": 0.944,
+								"source": "D(1,860,1035,898,1035,898,1102,860,1103)"
+							},
+							{
+								"content": "ふくよか",
+								"span": {
+									"offset": 125,
+									"length": 4
+								},
+								"confidence": 0.89,
+								"source": "D(1,891,1035,1038,1035,1038,1101,891,1102)"
+							},
+							{
+								"content": "な",
+								"span": {
+									"offset": 129,
+									"length": 1
+								},
+								"confidence": 0.935,
+								"source": "D(1,1036,1035,1078,1035,1078,1101,1036,1101)"
+							},
+							{
+								"content": "味わい",
+								"span": {
+									"offset": 130,
+									"length": 3
+								},
+								"confidence": 0.95,
+								"source": "D(1,1078,1035,1190,1035,1190,1100,1078,1101)"
+							},
+							{
+								"content": "。",
+								"span": {
+									"offset": 133,
+									"length": 1
+								},
+								"confidence": 0.996,
+								"source": "D(1,1185,1035,1209,1035,1209,1100,1185,1100)"
+							},
+							{
+								"content": "구",
+								"span": {
+									"offset": 136,
+									"length": 1
+								},
+								"confidence": 0.523,
+								"source": "D(1,1450,666,1475,656,1476,710,1453,714)"
+							},
+							{
+								"content": "一",
+								"span": {
+									"offset": 139,
+									"length": 1
+								},
+								"confidence": 0.217,
+								"source": "D(1,1377,968,1471,957,1474,979,1381,990)"
+							},
+							{
+								"content": "アスナ",
+								"span": {
+									"offset": 142,
+									"length": 3
+								},
+								"confidence": 0.192,
+								"source": "D(1,1387,1061,1473,1049,1476,1086,1394,1098)"
+							}
+						],
+						"lines": [
+							{
+								"content": "880",
+								"source": "D(1,1180,0,1428,26,1415,140,1166,102)",
+								"span": {
+									"offset": 0,
+									"length": 3
+								}
+							},
+							{
+								"content": "カモツル",
+								"source": "D(1,366,45,647,82,640,142,359,104)",
+								"span": {
+									"offset": 5,
+									"length": 4
+								}
+							},
+							{
+								"content": "+賀茂鶴 純米 広島錦",
+								"source": "D(1,149,85,1262,211,1249,385,129,260)",
+								"span": {
+									"offset": 11,
+									"length": 11
+								}
+							},
+							{
+								"content": "幼の酒米、広島錦を使用。",
+								"source": "D(1,292,315,1035,397,1028,492,282,412)",
+								"span": {
+									"offset": 24,
+									"length": 12
+								}
+							},
+							{
+								"content": "穏やかさの中に華やかさを感じ、甘みやれらかで",
+								"source": "D(1,237,419,1361,520,1353,615,229,514)",
+								"span": {
+									"offset": 37,
+									"length": 22
+								}
+							},
+							{
+								"content": "ふくよかに口中に広がる。",
+								"source": "D(1,234,536,838,567,834,648,229,615)",
+								"span": {
+									"offset": 60,
+									"length": 12
+								}
+							},
+							{
+								"content": "西条(広島)+2 ¥980-",
+								"source": "D(1,225,657,1308,682,1304,811,221,778)",
+								"span": {
+									"offset": 74,
+									"length": 14
+								}
+							},
+							{
+								"content": "デワザクラ",
+								"source": "D(1,249,811,501,816,500,878,248,873)",
+								"span": {
+									"offset": 90,
+									"length": 5
+								}
+							},
+							{
+								"content": "一出羽桜 呤釀 桜花",
+								"source": "D(1,103,872,1123,875,1122,1028,102,1027)",
+								"span": {
+									"offset": 97,
+									"length": 10
+								}
+							},
+							{
+								"content": "フルーティで、草やんかな哈醸香とふくよかな味わい。",
+								"source": "D(1,235,1040,1209,1034,1209,1100,235,1107)",
+								"span": {
+									"offset": 109,
+									"length": 25
+								}
+							},
+							{
+								"content": "구",
+								"source": "D(1,1450,657,1475,656,1476,713,1453,714)",
+								"span": {
+									"offset": 136,
+									"length": 1
+								}
+							},
+							{
+								"content": "一",
+								"source": "D(1,1377,968,1471,957,1474,981,1381,991)",
+								"span": {
+									"offset": 139,
+									"length": 1
+								}
+							},
+							{
+								"content": "アスナ",
+								"source": "D(1,1387,1061,1473,1048,1476,1086,1392,1098)",
+								"span": {
+									"offset": 142,
+									"length": 3
+								}
+							}
+						]
+					}
+				],
+				"paragraphs": [
+					{
+						"content": "880",
+						"source": "D(1,1178,0,1428,26,1415,140,1165,112)",
+						"span": {
+							"offset": 0,
+							"length": 3
+						}
+					},
+					{
+						"content": "カモツル",
+						"source": "D(1,366,45,648,82,640,142,358,104)",
+						"span": {
+							"offset": 5,
+							"length": 4
+						}
+					},
+					{
+						"content": "+賀茂鶴 純米 広島錦",
+						"source": "D(1,149,85,1268,210,1249,385,129,260)",
+						"span": {
+							"offset": 11,
+							"length": 11
+						}
+					},
+					{
+						"content": "幼の酒米、広島錦を使用。 穏やかさの中に華やかさを感じ、甘みやれらかで ふくよかに口中に広がる。",
+						"source": "D(1,240,312,1369,374,1352,676,223,614)",
+						"span": {
+							"offset": 24,
+							"length": 48
+						}
+					},
+					{
+						"content": "西条(広島)+2 ¥980-",
+						"source": "D(1,225,649,1308,682,1304,811,221,778)",
+						"span": {
+							"offset": 74,
+							"length": 14
+						}
+					},
+					{
+						"content": "デワザクラ",
+						"source": "D(1,249,811,501,816,500,878,248,873)",
+						"span": {
+							"offset": 90,
+							"length": 5
+						}
+					},
+					{
+						"content": "一出羽桜 呤釀 桜花",
+						"source": "D(1,103,872,1123,875,1122,1031,102,1027)",
+						"span": {
+							"offset": 97,
+							"length": 10
+						}
+					},
+					{
+						"content": "フルーティで、草やんかな哈醸香とふくよかな味わい。",
+						"source": "D(1,235,1040,1209,1034,1209,1102,235,1106)",
+						"span": {
+							"offset": 109,
+							"length": 25
+						}
+					},
+					{
+						"content": "구",
+						"source": "D(1,1450,657,1475,656,1475,713,1453,714)",
+						"span": {
+							"offset": 136,
+							"length": 1
+						}
+					},
+					{
+						"content": "一",
+						"source": "D(1,1377,968,1471,957,1474,981,1381,993)",
+						"span": {
+							"offset": 139,
+							"length": 1
+						}
+					},
+					{
+						"content": "アスナ",
+						"source": "D(1,1387,1061,1473,1048,1475,1086,1392,1098)",
+						"span": {
+							"offset": 142,
+							"length": 3
+						}
+					}
+				],
+				"sections": [
+					{
+						"span": {
+							"offset": 0,
+							"length": 145
+						},
+						"elements": [
+							"/paragraphs/0",
+							"/paragraphs/1",
+							"/paragraphs/2",
+							"/paragraphs/3",
+							"/paragraphs/4",
+							"/paragraphs/5",
+							"/paragraphs/6",
+							"/paragraphs/7",
+							"/paragraphs/8",
+							"/paragraphs/9",
+							"/paragraphs/10"
+						]
+					}
+				],
+				"analyzerId": "prebuilt-layout",
+				"mimeType": "image/jpeg"
+			}
+		]
+	},
+	"usage": {
+		"documentPagesStandard": 1
+	}
+}

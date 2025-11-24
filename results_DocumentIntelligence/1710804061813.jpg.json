@@ -1,0 +1,2461 @@
+{
+	"status": "succeeded",
+	"createdDateTime": "2025-11-24T03:23:00Z",
+	"lastUpdatedDateTime": "2025-11-24T03:23:04Z",
+	"analyzeResult": {
+		"apiVersion": "2024-11-30",
+		"modelId": "prebuilt-layout",
+		"stringIndexType": "utf16CodeUnit",
+		"content": "✔\n1880\n\nカモツル\n十賀茂鶴 純米 広島錦\n\n幻の酒米、広島錦を使用。\n穏やかさの中に華やかさを感じ、甘みやわらかで\nふくよかに口中に広がる。\n\n西条(広島)+2 ¥980-\n\nそ\n\nデワザクラ\n出羽月桜 吟醸 桜花\nフルーティで、草やかな吟醸香とふくよかな味わい。\n\nアスカ\n",
+		"pages": [
+			{
+				"pageNumber": 1,
+				"angle": 2.4577839374542236,
+				"width": 1477,
+				"height": 1108,
+				"unit": "pixel",
+				"words": [
+					{
+						"content": "✔",
+						"polygon": [
+							917,
+							0,
+							996,
+							3,
+							992,
+							65,
+							907,
+							59
+						],
+						"confidence": 0.227,
+						"span": {
+							"offset": 0,
+							"length": 1
+						}
+					},
+					{
+						"content": "1880",
+						"polygon": [
+							1092,
+							0,
+							1441,
+							22,
+							1430,
+							157,
+							1074,
+							116
+						],
+						"confidence": 0.491,
+						"span": {
+							"offset": 2,
+							"length": 4
+						}
+					},
+					{
+						"content": "カ",
+						"polygon": [
+							368,
+							46,
+							427,
+							52,
+							419,
+							113,
+							361,
+							107
+						],
+						"confidence": 0.962,
+						"span": {
+							"offset": 8,
+							"length": 1
+						}
+					},
+					{
+						"content": "モ",
+						"polygon": [
+							441,
+							53,
+							477,
+							59,
+							470,
+							119,
+							433,
+							114
+						],
+						"confidence": 0.99,
+						"span": {
+							"offset": 9,
+							"length": 1
+						}
+					},
+					{
+						"content": "ツ",
+						"polygon": [
+							501,
+							62,
+							539,
+							68,
+							531,
+							125,
+							494,
+							121
+						],
+						"confidence": 0.887,
+						"span": {
+							"offset": 10,
+							"length": 1
+						}
+					},
+					{
+						"content": "ル",
+						"polygon": [
+							570,
+							73,
+							646,
+							84,
+							646,
+							138,
+							562,
+							130
+						],
+						"confidence": 0.996,
+						"span": {
+							"offset": 11,
+							"length": 1
+						}
+					},
+					{
+						"content": "十",
+						"polygon": [
+							139,
+							78,
+							223,
+							89,
+							207,
+							278,
+							126,
+							275
+						],
+						"confidence": 0.83,
+						"span": {
+							"offset": 13,
+							"length": 1
+						}
+					},
+					{
+						"content": "賀",
+						"polygon": [
+							225,
+							89,
+							346,
+							106,
+							329,
+							290,
+							210,
+							278
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 14,
+							"length": 1
+						}
+					},
+					{
+						"content": "茂",
+						"polygon": [
+							385,
+							112,
+							529,
+							126,
+							514,
+							310,
+							370,
+							292
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 15,
+							"length": 1
+						}
+					},
+					{
+						"content": "鶴",
+						"polygon": [
+							546,
+							128,
+							667,
+							144,
+							655,
+							326,
+							532,
+							312
+						],
+						"confidence": 0.805,
+						"span": {
+							"offset": 16,
+							"length": 1
+						}
+					},
+					{
+						"content": "純",
+						"polygon": [
+							752,
+							157,
+							886,
+							179,
+							868,
+							346,
+							738,
+							334
+						],
+						"confidence": 0.956,
+						"span": {
+							"offset": 18,
+							"length": 1
+						}
+					},
+					{
+						"content": "米",
+						"polygon": [
+							889,
+							179,
+							977,
+							193,
+							958,
+							357,
+							871,
+							347
+						],
+						"confidence": 0.99,
+						"span": {
+							"offset": 19,
+							"length": 1
+						}
+					},
+					{
+						"content": "広",
+						"polygon": [
+							980,
+							193,
+							1069,
+							206,
+							1050,
+							368,
+							961,
+							357
+						],
+						"confidence": 0.961,
+						"span": {
+							"offset": 21,
+							"length": 1
+						}
+					},
+					{
+						"content": "島",
+						"polygon": [
+							1072,
+							206,
+							1138,
+							215,
+							1120,
+							375,
+							1052,
+							368
+						],
+						"confidence": 0.99,
+						"span": {
+							"offset": 22,
+							"length": 1
+						}
+					},
+					{
+						"content": "錦",
+						"polygon": [
+							1140,
+							215,
+							1264,
+							229,
+							1264,
+							383,
+							1123,
+							376
+						],
+						"confidence": 0.844,
+						"span": {
+							"offset": 23,
+							"length": 1
+						}
+					},
+					{
+						"content": "幻",
+						"polygon": [
+							295,
+							316,
+							358,
+							322,
+							345,
+							421,
+							281,
+							414
+						],
+						"confidence": 0.694,
+						"span": {
+							"offset": 26,
+							"length": 1
+						}
+					},
+					{
+						"content": "の",
+						"polygon": [
+							380,
+							325,
+							442,
+							333,
+							428,
+							429,
+							367,
+							423
+						],
+						"confidence": 0.996,
+						"span": {
+							"offset": 27,
+							"length": 1
+						}
+					},
+					{
+						"content": "酒",
+						"polygon": [
+							443,
+							333,
+							510,
+							340,
+							497,
+							437,
+							430,
+							429
+						],
+						"confidence": 0.98,
+						"span": {
+							"offset": 28,
+							"length": 1
+						}
+					},
+					{
+						"content": "米",
+						"polygon": [
+							519,
+							341,
+							585,
+							349,
+							573,
+							445,
+							507,
+							438
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 29,
+							"length": 1
+						}
+					},
+					{
+						"content": "、",
+						"polygon": [
+							595,
+							350,
+							619,
+							352,
+							606,
+							449,
+							582,
+							446
+						],
+						"confidence": 0.62,
+						"span": {
+							"offset": 30,
+							"length": 1
+						}
+					},
+					{
+						"content": "広",
+						"polygon": [
+							620,
+							352,
+							686,
+							359,
+							674,
+							457,
+							607,
+							449
+						],
+						"confidence": 0.977,
+						"span": {
+							"offset": 31,
+							"length": 1
+						}
+					},
+					{
+						"content": "島",
+						"polygon": [
+							696,
+							360,
+							745,
+							366,
+							731,
+							464,
+							683,
+							458
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 32,
+							"length": 1
+						}
+					},
+					{
+						"content": "錦",
+						"polygon": [
+							746,
+							366,
+							812,
+							374,
+							799,
+							471,
+							732,
+							464
+						],
+						"confidence": 0.811,
+						"span": {
+							"offset": 33,
+							"length": 1
+						}
+					},
+					{
+						"content": "を",
+						"polygon": [
+							835,
+							377,
+							871,
+							381,
+							859,
+							476,
+							821,
+							473
+						],
+						"confidence": 0.998,
+						"span": {
+							"offset": 34,
+							"length": 1
+						}
+					},
+					{
+						"content": "使",
+						"polygon": [
+							872,
+							381,
+							934,
+							388,
+							923,
+							482,
+							860,
+							476
+						],
+						"confidence": 0.98,
+						"span": {
+							"offset": 35,
+							"length": 1
+						}
+					},
+					{
+						"content": "用",
+						"polygon": [
+							935,
+							388,
+							997,
+							396,
+							987,
+							488,
+							924,
+							482
+						],
+						"confidence": 0.994,
+						"span": {
+							"offset": 36,
+							"length": 1
+						}
+					},
+					{
+						"content": "。",
+						"polygon": [
+							998,
+							396,
+							1035,
+							400,
+							1030,
+							489,
+							989,
+							488
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 37,
+							"length": 1
+						}
+					},
+					{
+						"content": "穏",
+						"polygon": [
+							240,
+							418,
+							298,
+							424,
+							287,
+							521,
+							228,
+							517
+						],
+						"confidence": 0.452,
+						"span": {
+							"offset": 39,
+							"length": 1
+						}
+					},
+					{
+						"content": "や",
+						"polygon": [
+							330,
+							427,
+							397,
+							436,
+							387,
+							528,
+							319,
+							523
+						],
+						"confidence": 0.994,
+						"span": {
+							"offset": 40,
+							"length": 1
+						}
+					},
+					{
+						"content": "か",
+						"polygon": [
+							399,
+							436,
+							444,
+							441,
+							434,
+							531,
+							389,
+							528
+						],
+						"confidence": 0.983,
+						"span": {
+							"offset": 41,
+							"length": 1
+						}
+					},
+					{
+						"content": "さ",
+						"polygon": [
+							445,
+							441,
+							490,
+							446,
+							481,
+							535,
+							435,
+							531
+						],
+						"confidence": 0.88,
+						"span": {
+							"offset": 42,
+							"length": 1
+						}
+					},
+					{
+						"content": "の",
+						"polygon": [
+							491,
+							446,
+							536,
+							450,
+							527,
+							539,
+							482,
+							535
+						],
+						"confidence": 0.977,
+						"span": {
+							"offset": 43,
+							"length": 1
+						}
+					},
+					{
+						"content": "中",
+						"polygon": [
+							537,
+							450,
+							594,
+							456,
+							585,
+							544,
+							528,
+							539
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 44,
+							"length": 1
+						}
+					},
+					{
+						"content": "に",
+						"polygon": [
+							595,
+							456,
+							640,
+							460,
+							632,
+							548,
+							586,
+							544
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 45,
+							"length": 1
+						}
+					},
+					{
+						"content": "華",
+						"polygon": [
+							641,
+							460,
+							702,
+							467,
+							694,
+							552,
+							633,
+							548
+						],
+						"confidence": 0.676,
+						"span": {
+							"offset": 46,
+							"length": 1
+						}
+					},
+					{
+						"content": "や",
+						"polygon": [
+							711,
+							467,
+							767,
+							474,
+							759,
+							558,
+							703,
+							553
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 47,
+							"length": 1
+						}
+					},
+					{
+						"content": "か",
+						"polygon": [
+							768,
+							474,
+							813,
+							479,
+							805,
+							562,
+							760,
+							558
+						],
+						"confidence": 0.98,
+						"span": {
+							"offset": 48,
+							"length": 1
+						}
+					},
+					{
+						"content": "さ",
+						"polygon": [
+							815,
+							479,
+							848,
+							482,
+							839,
+							565,
+							806,
+							562
+						],
+						"confidence": 0.992,
+						"span": {
+							"offset": 49,
+							"length": 1
+						}
+					},
+					{
+						"content": "を",
+						"polygon": [
+							849,
+							482,
+							894,
+							486,
+							886,
+							569,
+							841,
+							565
+						],
+						"confidence": 0.998,
+						"span": {
+							"offset": 50,
+							"length": 1
+						}
+					},
+					{
+						"content": "感",
+						"polygon": [
+							895,
+							486,
+							963,
+							492,
+							956,
+							576,
+							887,
+							569
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 51,
+							"length": 1
+						}
+					},
+					{
+						"content": "じ",
+						"polygon": [
+							965,
+							492,
+							1010,
+							496,
+							1002,
+							581,
+							957,
+							576
+						],
+						"confidence": 0.996,
+						"span": {
+							"offset": 52,
+							"length": 1
+						}
+					},
+					{
+						"content": "、",
+						"polygon": [
+							1011,
+							496,
+							1033,
+							498,
+							1024,
+							583,
+							1003,
+							581
+						],
+						"confidence": 0.917,
+						"span": {
+							"offset": 53,
+							"length": 1
+						}
+					},
+					{
+						"content": "甘",
+						"polygon": [
+							1034,
+							498,
+							1079,
+							502,
+							1071,
+							588,
+							1026,
+							583
+						],
+						"confidence": 0.997,
+						"span": {
+							"offset": 54,
+							"length": 1
+						}
+					},
+					{
+						"content": "み",
+						"polygon": [
+							1081,
+							502,
+							1125,
+							506,
+							1117,
+							594,
+							1072,
+							589
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 55,
+							"length": 1
+						}
+					},
+					{
+						"content": "や",
+						"polygon": [
+							1127,
+							506,
+							1160,
+							509,
+							1152,
+							597,
+							1118,
+							594
+						],
+						"confidence": 0.996,
+						"span": {
+							"offset": 56,
+							"length": 1
+						}
+					},
+					{
+						"content": "わ",
+						"polygon": [
+							1162,
+							509,
+							1218,
+							514,
+							1209,
+							603,
+							1153,
+							597
+						],
+						"confidence": 0.954,
+						"span": {
+							"offset": 57,
+							"length": 1
+						}
+					},
+					{
+						"content": "ら",
+						"polygon": [
+							1219,
+							515,
+							1253,
+							518,
+							1244,
+							605,
+							1211,
+							603
+						],
+						"confidence": 0.985,
+						"span": {
+							"offset": 58,
+							"length": 1
+						}
+					},
+					{
+						"content": "か",
+						"polygon": [
+							1254,
+							518,
+							1299,
+							522,
+							1290,
+							609,
+							1245,
+							605
+						],
+						"confidence": 0.994,
+						"span": {
+							"offset": 59,
+							"length": 1
+						}
+					},
+					{
+						"content": "で",
+						"polygon": [
+							1300,
+							523,
+							1363,
+							529,
+							1363,
+							612,
+							1291,
+							609
+						],
+						"confidence": 0.996,
+						"span": {
+							"offset": 60,
+							"length": 1
+						}
+					},
+					{
+						"content": "ふ",
+						"polygon": [
+							235,
+							536,
+							296,
+							539,
+							290,
+							621,
+							230,
+							619
+						],
+						"confidence": 0.98,
+						"span": {
+							"offset": 62,
+							"length": 1
+						}
+					},
+					{
+						"content": "く",
+						"polygon": [
+							297,
+							539,
+							339,
+							541,
+							333,
+							623,
+							291,
+							621
+						],
+						"confidence": 0.765,
+						"span": {
+							"offset": 63,
+							"length": 1
+						}
+					},
+					{
+						"content": "よ",
+						"polygon": [
+							341,
+							541,
+							383,
+							544,
+							377,
+							626,
+							335,
+							623
+						],
+						"confidence": 0.966,
+						"span": {
+							"offset": 64,
+							"length": 1
+						}
+					},
+					{
+						"content": "か",
+						"polygon": [
+							384,
+							544,
+							441,
+							546,
+							435,
+							629,
+							378,
+							626
+						],
+						"confidence": 0.99,
+						"span": {
+							"offset": 65,
+							"length": 1
+						}
+					},
+					{
+						"content": "に",
+						"polygon": [
+							449,
+							547,
+							502,
+							550,
+							496,
+							632,
+							443,
+							630
+						],
+						"confidence": 0.903,
+						"span": {
+							"offset": 66,
+							"length": 1
+						}
+					},
+					{
+						"content": "口",
+						"polygon": [
+							503,
+							550,
+							556,
+							552,
+							550,
+							636,
+							497,
+							633
+						],
+						"confidence": 0.816,
+						"span": {
+							"offset": 67,
+							"length": 1
+						}
+					},
+					{
+						"content": "中",
+						"polygon": [
+							558,
+							552,
+							600,
+							554,
+							593,
+							638,
+							552,
+							636
+						],
+						"confidence": 0.996,
+						"span": {
+							"offset": 68,
+							"length": 1
+						}
+					},
+					{
+						"content": "に",
+						"polygon": [
+							601,
+							554,
+							643,
+							556,
+							637,
+							640,
+							595,
+							638
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 69,
+							"length": 1
+						}
+					},
+					{
+						"content": "広",
+						"polygon": [
+							644,
+							556,
+							697,
+							559,
+							690,
+							643,
+							638,
+							640
+						],
+						"confidence": 0.991,
+						"span": {
+							"offset": 70,
+							"length": 1
+						}
+					},
+					{
+						"content": "が",
+						"polygon": [
+							699,
+							559,
+							762,
+							564,
+							755,
+							645,
+							692,
+							643
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 71,
+							"length": 1
+						}
+					},
+					{
+						"content": "る",
+						"polygon": [
+							764,
+							564,
+							806,
+							567,
+							799,
+							648,
+							756,
+							645
+						],
+						"confidence": 0.996,
+						"span": {
+							"offset": 72,
+							"length": 1
+						}
+					},
+					{
+						"content": "。",
+						"polygon": [
+							807,
+							567,
+							839,
+							570,
+							836,
+							649,
+							800,
+							648
+						],
+						"confidence": 0.996,
+						"span": {
+							"offset": 73,
+							"length": 1
+						}
+					},
+					{
+						"content": "西",
+						"polygon": [
+							227,
+							658,
+							305,
+							657,
+							299,
+							781,
+							222,
+							776
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 76,
+							"length": 1
+						}
+					},
+					{
+						"content": "条",
+						"polygon": [
+							307,
+							657,
+							394,
+							663,
+							384,
+							783,
+							301,
+							781
+						],
+						"confidence": 0.997,
+						"span": {
+							"offset": 77,
+							"length": 1
+						}
+					},
+					{
+						"content": "(",
+						"polygon": [
+							407,
+							663,
+							472,
+							664,
+							462,
+							785,
+							397,
+							783
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 78,
+							"length": 1
+						}
+					},
+					{
+						"content": "広",
+						"polygon": [
+							474,
+							664,
+							538,
+							666,
+							529,
+							787,
+							464,
+							785
+						],
+						"confidence": 0.606,
+						"span": {
+							"offset": 79,
+							"length": 1
+						}
+					},
+					{
+						"content": "島",
+						"polygon": [
+							541,
+							666,
+							605,
+							669,
+							596,
+							791,
+							531,
+							787
+						],
+						"confidence": 0.982,
+						"span": {
+							"offset": 80,
+							"length": 1
+						}
+					},
+					{
+						"content": ")+2",
+						"polygon": [
+							607,
+							669,
+							887,
+							674,
+							880,
+							801,
+							598,
+							791
+						],
+						"confidence": 0.975,
+						"span": {
+							"offset": 81,
+							"length": 3
+						}
+					},
+					{
+						"content": "¥980-",
+						"polygon": [
+							927,
+							674,
+							1310,
+							682,
+							1302,
+							816,
+							920,
+							803
+						],
+						"confidence": 0.748,
+						"span": {
+							"offset": 85,
+							"length": 5
+						}
+					},
+					{
+						"content": "そ",
+						"polygon": [
+							1449,
+							657,
+							1476,
+							651,
+							1474,
+							713,
+							1445,
+							714
+						],
+						"confidence": 0.387,
+						"span": {
+							"offset": 92,
+							"length": 1
+						}
+					},
+					{
+						"content": "デ",
+						"polygon": [
+							252,
+							812,
+							291,
+							813,
+							288,
+							871,
+							250,
+							871
+						],
+						"confidence": 0.982,
+						"span": {
+							"offset": 95,
+							"length": 1
+						}
+					},
+					{
+						"content": "ワ",
+						"polygon": [
+							312,
+							813,
+							352,
+							813,
+							349,
+							872,
+							309,
+							872
+						],
+						"confidence": 0.992,
+						"span": {
+							"offset": 96,
+							"length": 1
+						}
+					},
+					{
+						"content": "ザ",
+						"polygon": [
+							358,
+							813,
+							398,
+							814,
+							395,
+							873,
+							355,
+							872
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 97,
+							"length": 1
+						}
+					},
+					{
+						"content": "ク",
+						"polygon": [
+							420,
+							815,
+							449,
+							816,
+							446,
+							874,
+							416,
+							874
+						],
+						"confidence": 0.992,
+						"span": {
+							"offset": 98,
+							"length": 1
+						}
+					},
+					{
+						"content": "ラ",
+						"polygon": [
+							450,
+							816,
+							501,
+							818,
+							501,
+							874,
+							447,
+							874
+						],
+						"confidence": 0.996,
+						"span": {
+							"offset": 99,
+							"length": 1
+						}
+					},
+					{
+						"content": "出",
+						"polygon": [
+							128,
+							872,
+							294,
+							870,
+							290,
+							1027,
+							126,
+							1028
+						],
+						"confidence": 0.482,
+						"span": {
+							"offset": 101,
+							"length": 1
+						}
+					},
+					{
+						"content": "羽",
+						"polygon": [
+							296,
+							870,
+							352,
+							870,
+							348,
+							1026,
+							292,
+							1027
+						],
+						"confidence": 0.905,
+						"span": {
+							"offset": 102,
+							"length": 1
+						}
+					},
+					{
+						"content": "月",
+						"polygon": [
+							354,
+							870,
+							468,
+							872,
+							465,
+							1028,
+							351,
+							1027
+						],
+						"confidence": 0.705,
+						"span": {
+							"offset": 103,
+							"length": 1
+						}
+					},
+					{
+						"content": "桜",
+						"polygon": [
+							470,
+							872,
+							571,
+							874,
+							570,
+							1028,
+							468,
+							1028
+						],
+						"confidence": 0.934,
+						"span": {
+							"offset": 104,
+							"length": 1
+						}
+					},
+					{
+						"content": "吟",
+						"polygon": [
+							663,
+							878,
+							764,
+							884,
+							762,
+							1028,
+							662,
+							1028
+						],
+						"confidence": 0.693,
+						"span": {
+							"offset": 106,
+							"length": 1
+						}
+					},
+					{
+						"content": "醸",
+						"polygon": [
+							779,
+							885,
+							880,
+							891,
+							878,
+							1026,
+							777,
+							1028
+						],
+						"confidence": 0.981,
+						"span": {
+							"offset": 107,
+							"length": 1
+						}
+					},
+					{
+						"content": "桜",
+						"polygon": [
+							913,
+							893,
+							1007,
+							895,
+							1006,
+							1026,
+							912,
+							1025
+						],
+						"confidence": 0.914,
+						"span": {
+							"offset": 109,
+							"length": 1
+						}
+					},
+					{
+						"content": "花",
+						"polygon": [
+							1010,
+							895,
+							1123,
+							896,
+							1123,
+							1023,
+							1009,
+							1026
+						],
+						"confidence": 0.996,
+						"span": {
+							"offset": 110,
+							"length": 1
+						}
+					},
+					{
+						"content": "フ",
+						"polygon": [
+							234,
+							1047,
+							283,
+							1047,
+							285,
+							1107,
+							237,
+							1107
+						],
+						"confidence": 0.997,
+						"span": {
+							"offset": 112,
+							"length": 1
+						}
+					},
+					{
+						"content": "ル",
+						"polygon": [
+							284,
+							1047,
+							335,
+							1045,
+							337,
+							1107,
+							286,
+							1107
+						],
+						"confidence": 0.995,
+						"span": {
+							"offset": 113,
+							"length": 1
+						}
+					},
+					{
+						"content": "ー",
+						"polygon": [
+							336,
+							1045,
+							361,
+							1044,
+							363,
+							1107,
+							338,
+							1107
+						],
+						"confidence": 0.999,
+						"span": {
+							"offset": 114,
+							"length": 1
+						}
+					},
+					{
+						"content": "テ",
+						"polygon": [
+							362,
+							1044,
+							386,
+							1044,
+							389,
+							1107,
+							364,
+							1107
+						],
+						"confidence": 0.996,
+						"span": {
+							"offset": 115,
+							"length": 1
+						}
+					},
+					{
+						"content": "ィ",
+						"polygon": [
+							387,
+							1044,
+							438,
+							1042,
+							441,
+							1106,
+							390,
+							1107
+						],
+						"confidence": 0.996,
+						"span": {
+							"offset": 116,
+							"length": 1
+						}
+					},
+					{
+						"content": "で",
+						"polygon": [
+							439,
+							1042,
+							473,
+							1041,
+							476,
+							1106,
+							442,
+							1106
+						],
+						"confidence": 1,
+						"span": {
+							"offset": 117,
+							"length": 1
+						}
+					},
+					{
+						"content": "、",
+						"polygon": [
+							474,
+							1041,
+							498,
+							1041,
+							502,
+							1106,
+							477,
+							1106
+						],
+						"confidence": 1,
+						"span": {
+							"offset": 118,
+							"length": 1
+						}
+					},
+					{
+						"content": "草",
+						"polygon": [
+							500,
+							1041,
+							545,
+							1040,
+							548,
+							1106,
+							503,
+							1106
+						],
+						"confidence": 0.893,
+						"span": {
+							"offset": 119,
+							"length": 1
+						}
+					},
+					{
+						"content": "や",
+						"polygon": [
+							560,
+							1039,
+							605,
+							1039,
+							608,
+							1105,
+							563,
+							1105
+						],
+						"confidence": 0.881,
+						"span": {
+							"offset": 120,
+							"length": 1
+						}
+					},
+					{
+						"content": "か",
+						"polygon": [
+							612,
+							1039,
+							645,
+							1038,
+							647,
+							1105,
+							614,
+							1105
+						],
+						"confidence": 0.942,
+						"span": {
+							"offset": 121,
+							"length": 1
+						}
+					},
+					{
+						"content": "な",
+						"polygon": [
+							646,
+							1038,
+							688,
+							1037,
+							690,
+							1104,
+							648,
+							1105
+						],
+						"confidence": 0.999,
+						"span": {
+							"offset": 122,
+							"length": 1
+						}
+					},
+					{
+						"content": "吟",
+						"polygon": [
+							689,
+							1037,
+							734,
+							1036,
+							736,
+							1104,
+							691,
+							1104
+						],
+						"confidence": 1,
+						"span": {
+							"offset": 123,
+							"length": 1
+						}
+					},
+					{
+						"content": "醸",
+						"polygon": [
+							750,
+							1036,
+							795,
+							1035,
+							796,
+							1104,
+							751,
+							1104
+						],
+						"confidence": 0.998,
+						"span": {
+							"offset": 124,
+							"length": 1
+						}
+					},
+					{
+						"content": "香",
+						"polygon": [
+							810,
+							1035,
+							852,
+							1034,
+							854,
+							1103,
+							812,
+							1103
+						],
+						"confidence": 1,
+						"span": {
+							"offset": 125,
+							"length": 1
+						}
+					},
+					{
+						"content": "と",
+						"polygon": [
+							853,
+							1034,
+							886,
+							1034,
+							888,
+							1103,
+							855,
+							1103
+						],
+						"confidence": 0.999,
+						"span": {
+							"offset": 126,
+							"length": 1
+						}
+					},
+					{
+						"content": "ふ",
+						"polygon": [
+							887,
+							1034,
+							929,
+							1034,
+							931,
+							1102,
+							889,
+							1103
+						],
+						"confidence": 0.999,
+						"span": {
+							"offset": 127,
+							"length": 1
+						}
+					},
+					{
+						"content": "く",
+						"polygon": [
+							931,
+							1034,
+							964,
+							1034,
+							965,
+							1102,
+							932,
+							1102
+						],
+						"confidence": 0.999,
+						"span": {
+							"offset": 128,
+							"length": 1
+						}
+					},
+					{
+						"content": "よ",
+						"polygon": [
+							965,
+							1034,
+							990,
+							1035,
+							991,
+							1102,
+							966,
+							1102
+						],
+						"confidence": 1,
+						"span": {
+							"offset": 129,
+							"length": 1
+						}
+					},
+					{
+						"content": "か",
+						"polygon": [
+							991,
+							1035,
+							1033,
+							1035,
+							1035,
+							1102,
+							992,
+							1102
+						],
+						"confidence": 1,
+						"span": {
+							"offset": 130,
+							"length": 1
+						}
+					},
+					{
+						"content": "な",
+						"polygon": [
+							1034,
+							1035,
+							1067,
+							1035,
+							1069,
+							1102,
+							1036,
+							1102
+						],
+						"confidence": 0.953,
+						"span": {
+							"offset": 131,
+							"length": 1
+						}
+					},
+					{
+						"content": "味",
+						"polygon": [
+							1069,
+							1035,
+							1114,
+							1035,
+							1115,
+							1102,
+							1070,
+							1102
+						],
+						"confidence": 0.999,
+						"span": {
+							"offset": 132,
+							"length": 1
+						}
+					},
+					{
+						"content": "わ",
+						"polygon": [
+							1120,
+							1035,
+							1154,
+							1035,
+							1155,
+							1102,
+							1122,
+							1102
+						],
+						"confidence": 1,
+						"span": {
+							"offset": 133,
+							"length": 1
+						}
+					},
+					{
+						"content": "い",
+						"polygon": [
+							1155,
+							1035,
+							1188,
+							1036,
+							1189,
+							1102,
+							1156,
+							1102
+						],
+						"confidence": 1,
+						"span": {
+							"offset": 134,
+							"length": 1
+						}
+					},
+					{
+						"content": "。",
+						"polygon": [
+							1189,
+							1036,
+							1209,
+							1036,
+							1209,
+							1102,
+							1190,
+							1102
+						],
+						"confidence": 1,
+						"span": {
+							"offset": 135,
+							"length": 1
+						}
+					},
+					{
+						"content": "ア",
+						"polygon": [
+							1386,
+							1061,
+							1416,
+							1056,
+							1427,
+							1094,
+							1397,
+							1099
+						],
+						"confidence": 0.916,
+						"span": {
+							"offset": 138,
+							"length": 1
+						}
+					},
+					{
+						"content": "ス",
+						"polygon": [
+							1417,
+							1056,
+							1437,
+							1052,
+							1449,
+							1092,
+							1428,
+							1094
+						],
+						"confidence": 0.964,
+						"span": {
+							"offset": 139,
+							"length": 1
+						}
+					},
+					{
+						"content": "カ",
+						"polygon": [
+							1438,
+							1051,
+							1474,
+							1045,
+							1476,
+							1089,
+							1449,
+							1092
+						],
+						"confidence": 0.456,
+						"span": {
+							"offset": 140,
+							"length": 1
+						}
+					}
+				],
+				"lines": [
+					{
+						"content": "✔",
+						"polygon": [
+							872,
+							0,
+							996,
+							2,
+							991,
+							65,
+							867,
+							56
+						],
+						"spans": [
+							{
+								"offset": 0,
+								"length": 1
+							}
+						]
+					},
+					{
+						"content": "1880",
+						"polygon": [
+							1091,
+							0,
+							1441,
+							20,
+							1425,
+							156,
+							1075,
+							114
+						],
+						"spans": [
+							{
+								"offset": 2,
+								"length": 4
+							}
+						]
+					},
+					{
+						"content": "カモツル",
+						"polygon": [
+							368,
+							45,
+							646,
+							77,
+							639,
+							138,
+							361,
+							106
+						],
+						"spans": [
+							{
+								"offset": 8,
+								"length": 4
+							}
+						]
+					},
+					{
+						"content": "十賀茂鶴 純米 広島錦",
+						"polygon": [
+							139,
+							78,
+							1264,
+							209,
+							1243,
+							383,
+							126,
+							270
+						],
+						"spans": [
+							{
+								"offset": 13,
+								"length": 11
+							}
+						]
+					},
+					{
+						"content": "幻の酒米、広島錦を使用。",
+						"polygon": [
+							292,
+							316,
+							1035,
+							395,
+							1025,
+							489,
+							281,
+							413
+						],
+						"spans": [
+							{
+								"offset": 26,
+								"length": 12
+							}
+						]
+					},
+					{
+						"content": "穏やかさの中に華やかさを感じ、甘みやわらかで",
+						"polygon": [
+							237,
+							418,
+							1363,
+							521,
+							1354,
+							612,
+							228,
+							516
+						],
+						"spans": [
+							{
+								"offset": 39,
+								"length": 22
+							}
+						]
+					},
+					{
+						"content": "ふくよかに口中に広がる。",
+						"polygon": [
+							234,
+							535,
+							839,
+							566,
+							834,
+							649,
+							230,
+							618
+						],
+						"spans": [
+							{
+								"offset": 62,
+								"length": 12
+							}
+						]
+					},
+					{
+						"content": "西条(広島)+2 ¥980-",
+						"polygon": [
+							228,
+							657,
+							1310,
+							680,
+							1304,
+							816,
+							222,
+							776
+						],
+						"spans": [
+							{
+								"offset": 76,
+								"length": 14
+							}
+						]
+					},
+					{
+						"content": "そ",
+						"polygon": [
+							1449,
+							650,
+							1476,
+							651,
+							1472,
+							714,
+							1446,
+							713
+						],
+						"spans": [
+							{
+								"offset": 92,
+								"length": 1
+							}
+						]
+					},
+					{
+						"content": "デワザクラ",
+						"polygon": [
+							251,
+							812,
+							501,
+							816,
+							500,
+							874,
+							250,
+							870
+						],
+						"spans": [
+							{
+								"offset": 95,
+								"length": 5
+							}
+						]
+					},
+					{
+						"content": "出羽月桜 吟醸 桜花",
+						"polygon": [
+							127,
+							868,
+							1122,
+							869,
+							1122,
+							1028,
+							126,
+							1027
+						],
+						"spans": [
+							{
+								"offset": 101,
+								"length": 10
+							}
+						]
+					},
+					{
+						"content": "フルーティで、草やかな吟醸香とふくよかな味わい。",
+						"polygon": [
+							234,
+							1038,
+							1208,
+							1033,
+							1209,
+							1101,
+							235,
+							1107
+						],
+						"spans": [
+							{
+								"offset": 112,
+								"length": 24
+							}
+						]
+					},
+					{
+						"content": "アスカ",
+						"polygon": [
+							1386,
+							1060,
+							1473,
+							1045,
+							1476,
+							1087,
+							1393,
+							1099
+						],
+						"spans": [
+							{
+								"offset": 138,
+								"length": 3
+							}
+						]
+					}
+				],
+				"spans": [
+					{
+						"offset": 0,
+						"length": 142
+					}
+				]
+			}
+		],
+		"paragraphs": [
+			{
+				"spans": [
+					{
+						"offset": 0,
+						"length": 6
+					}
+				],
+				"boundingRegions": [
+					{
+						"pageNumber": 1,
+						"polygon": [
+							877,
+							0,
+							1441,
+							20,
+							1425,
+							156,
+							861,
+							89
+						]
+					}
+				],
+				"content": "✔ 1880"
+			},
+			{
+				"spans": [
+					{
+						"offset": 8,
+						"length": 16
+					}
+				],
+				"boundingRegions": [
+					{
+						"pageNumber": 1,
+						"polygon": [
+							145,
+							23,
+							1271,
+							136,
+							1246,
+							383,
+							120,
+							270
+						]
+					}
+				],
+				"content": "カモツル 十賀茂鶴 純米 広島錦"
+			},
+			{
+				"spans": [
+					{
+						"offset": 26,
+						"length": 48
+					}
+				],
+				"boundingRegions": [
+					{
+						"pageNumber": 1,
+						"polygon": [
+							239,
+							313,
+							1371,
+							372,
+							1355,
+							676,
+							223,
+							617
+						]
+					}
+				],
+				"content": "幻の酒米、広島錦を使用。 穏やかさの中に華やかさを感じ、甘みやわらかで ふくよかに口中に広がる。"
+			},
+			{
+				"spans": [
+					{
+						"offset": 76,
+						"length": 14
+					}
+				],
+				"boundingRegions": [
+					{
+						"pageNumber": 1,
+						"polygon": [
+							227,
+							640,
+							1310,
+							680,
+							1305,
+							816,
+							222,
+							776
+						]
+					}
+				],
+				"content": "西条(広島)+2 ¥980-"
+			},
+			{
+				"spans": [
+					{
+						"offset": 92,
+						"length": 1
+					}
+				],
+				"boundingRegions": [
+					{
+						"pageNumber": 1,
+						"polygon": [
+							1449,
+							649,
+							1475,
+							651,
+							1472,
+							715,
+							1446,
+							713
+						]
+					}
+				],
+				"content": "そ"
+			},
+			{
+				"spans": [
+					{
+						"offset": 95,
+						"length": 41
+					}
+				],
+				"boundingRegions": [
+					{
+						"pageNumber": 1,
+						"polygon": [
+							125,
+							813,
+							1207,
+							806,
+							1209,
+							1101,
+							127,
+							1106
+						]
+					}
+				],
+				"content": "デワザクラ 出羽月桜 吟醸 桜花 フルーティで、草やかな吟醸香とふくよかな味わい。"
+			},
+			{
+				"spans": [
+					{
+						"offset": 138,
+						"length": 3
+					}
+				],
+				"boundingRegions": [
+					{
+						"pageNumber": 1,
+						"polygon": [
+							1386,
+							1060,
+							1473,
+							1045,
+							1475,
+							1087,
+							1393,
+							1101
+						]
+					}
+				],
+				"content": "アスカ"
+			}
+		],
+		"styles": [
+			{
+				"confidence": 0.4,
+				"spans": [
+					{
+						"offset": 13,
+						"length": 11
+					}
+				],
+				"isHandwritten": true
+			},
+			{
+				"confidence": 0.6,
+				"spans": [
+					{
+						"offset": 39,
+						"length": 35
+					}
+				],
+				"isHandwritten": true
+			},
+			{
+				"confidence": 0.3,
+				"spans": [
+					{
+						"offset": 76,
+						"length": 14
+					}
+				],
+				"isHandwritten": true
+			}
+		],
+		"contentFormat": "markdown",
+		"sections": [
+			{
+				"spans": [
+					{
+						"offset": 0,
+						"length": 141
+					}
+				],
+				"elements": [
+					"/paragraphs/0",
+					"/paragraphs/1",
+					"/paragraphs/2",
+					"/paragraphs/3",
+					"/paragraphs/4",
+					"/paragraphs/5",
+					"/paragraphs/6"
+				]
+			}
+		]
+	}
+}

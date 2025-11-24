@@ -1,0 +1,919 @@
+{
+	"id": "ca54a1e1-ee57-4072-a5e2-51fffacec687",
+	"status": "Succeeded",
+	"result": {
+		"analyzerId": "prebuilt-layout",
+		"apiVersion": "2025-11-01",
+		"createdAt": "2025-11-24T02:55:14Z",
+		"warnings": [],
+		"contents": [
+			{
+				"path": "input1",
+				"markdown": "# NOTICE!\n\nテラス席は地域猫にちも利用します\nアレルギー等の方はご注意ください。\nまた、人間の食べ物は猫にとって毒なので\n食べカスやゴミの放置はご遠慮ください!\n\n宿泊者様以外のお席のご利用は\nフロントでのご注文を先にお願いします\n\n白いよく鳴く猫がチビでずっと寝てる猫がたぬきです\nCHIBI\nTANUKI\n",
+				"kind": "document",
+				"startPageNumber": 1,
+				"endPageNumber": 1,
+				"unit": "pixel",
+				"pages": [
+					{
+						"pageNumber": 1,
+						"angle": -37.6351,
+						"width": 4032,
+						"height": 2268,
+						"spans": [
+							{
+								"offset": 0,
+								"length": 160
+							}
+						],
+						"words": [
+							{
+								"content": "NOTICE",
+								"span": {
+									"offset": 2,
+									"length": 6
+								},
+								"confidence": 0.81,
+								"source": "D(1,1600,786,2226,368,2368,510,1750,915)"
+							},
+							{
+								"content": "!",
+								"span": {
+									"offset": 8,
+									"length": 1
+								},
+								"confidence": 0.993,
+								"source": "D(1,2220,372,2294,333,2439,471,2361,513)"
+							},
+							{
+								"content": "テラス",
+								"span": {
+									"offset": 11,
+									"length": 3
+								},
+								"confidence": 0.879,
+								"source": "D(1,1567,1134,1733,1003,1822,1076,1656,1204)"
+							},
+							{
+								"content": "席",
+								"span": {
+									"offset": 14,
+									"length": 1
+								},
+								"confidence": 0.935,
+								"source": "D(1,1733,1003,1802,948,1888,1021,1822,1076)"
+							},
+							{
+								"content": "は",
+								"span": {
+									"offset": 15,
+									"length": 1
+								},
+								"confidence": 0.999,
+								"source": "D(1,1812,940,1877,893,1960,964,1898,1012)"
+							},
+							{
+								"content": "地域",
+								"span": {
+									"offset": 16,
+									"length": 2
+								},
+								"confidence": 0.866,
+								"source": "D(1,1887,885,2045,769,2128,840,1970,956)"
+							},
+							{
+								"content": "猫",
+								"span": {
+									"offset": 18,
+									"length": 1
+								},
+								"confidence": 0.906,
+								"source": "D(1,2042,771,2119,720,2207,787,2124,843)"
+							},
+							{
+								"content": "に",
+								"span": {
+									"offset": 19,
+									"length": 1
+								},
+								"confidence": 0.876,
+								"source": "D(1,2130,713,2181,678,2262,747,2216,780)"
+							},
+							{
+								"content": "ち",
+								"span": {
+									"offset": 20,
+									"length": 1
+								},
+								"confidence": 0.829,
+								"source": "D(1,2182,677,2218,652,2298,721,2263,746)"
+							},
+							{
+								"content": "も",
+								"span": {
+									"offset": 21,
+									"length": 1
+								},
+								"confidence": 0.979,
+								"source": "D(1,2227,646,2269,617,2349,686,2307,715)"
+							},
+							{
+								"content": "利用",
+								"span": {
+									"offset": 22,
+									"length": 2
+								},
+								"confidence": 0.99,
+								"source": "D(1,2281,608,2393,538,2475,605,2361,677)"
+							},
+							{
+								"content": "し",
+								"span": {
+									"offset": 24,
+									"length": 1
+								},
+								"confidence": 0.996,
+								"source": "D(1,2410,527,2440,506,2523,573,2492,594)"
+							},
+							{
+								"content": "ます",
+								"span": {
+									"offset": 25,
+									"length": 2
+								},
+								"confidence": 0.995,
+								"source": "D(1,2446,502,2536,440,2614,506,2529,569)"
+							},
+							{
+								"content": "アレルギー",
+								"span": {
+									"offset": 28,
+									"length": 5
+								},
+								"confidence": 0.932,
+								"source": "D(1,1701,1216,1959,1001,2044,1084,1794,1292)"
+							},
+							{
+								"content": "等",
+								"span": {
+									"offset": 33,
+									"length": 1
+								},
+								"confidence": 0.981,
+								"source": "D(1,1962,998,2021,950,2105,1031,2047,1081)"
+							},
+							{
+								"content": "の",
+								"span": {
+									"offset": 34,
+									"length": 1
+								},
+								"confidence": 0.996,
+								"source": "D(1,2025,946,2072,910,2152,991,2109,1027)"
+							},
+							{
+								"content": "方",
+								"span": {
+									"offset": 35,
+									"length": 1
+								},
+								"confidence": 0.973,
+								"source": "D(1,2078,905,2129,865,2207,946,2158,986)"
+							},
+							{
+								"content": "は",
+								"span": {
+									"offset": 36,
+									"length": 1
+								},
+								"confidence": 0.982,
+								"source": "D(1,2132,862,2185,818,2265,900,2210,944)"
+							},
+							{
+								"content": "ご",
+								"span": {
+									"offset": 37,
+									"length": 1
+								},
+								"confidence": 0.941,
+								"source": "D(1,2193,813,2236,785,2317,864,2273,893)"
+							},
+							{
+								"content": "注意",
+								"span": {
+									"offset": 38,
+									"length": 2
+								},
+								"confidence": 0.713,
+								"source": "D(1,2237,784,2354,701,2438,777,2318,863)"
+							},
+							{
+								"content": "くだ",
+								"span": {
+									"offset": 40,
+									"length": 2
+								},
+								"confidence": 0.802,
+								"source": "D(1,2358,699,2460,638,2545,709,2442,775)"
+							},
+							{
+								"content": "さい",
+								"span": {
+									"offset": 42,
+									"length": 2
+								},
+								"confidence": 0.395,
+								"source": "D(1,2452,643,2542,584,2627,652,2537,714)"
+							},
+							{
+								"content": "。",
+								"span": {
+									"offset": 44,
+									"length": 1
+								},
+								"confidence": 0.994,
+								"source": "D(1,2552,577,2579,558,2664,626,2637,646)"
+							},
+							{
+								"content": "また",
+								"span": {
+									"offset": 46,
+									"length": 2
+								},
+								"confidence": 0.98,
+								"source": "D(1,1714,1382,1829,1288,1932,1367,1813,1465)"
+							},
+							{
+								"content": "、",
+								"span": {
+									"offset": 48,
+									"length": 1
+								},
+								"confidence": 0.428,
+								"source": "D(1,1834,1284,1854,1268,1957,1346,1937,1362)"
+							},
+							{
+								"content": "人間",
+								"span": {
+									"offset": 49,
+									"length": 2
+								},
+								"confidence": 0.885,
+								"source": "D(1,1873,1252,1997,1151,2105,1224,1977,1329)"
+							},
+							{
+								"content": "の",
+								"span": {
+									"offset": 51,
+									"length": 1
+								},
+								"confidence": 0.993,
+								"source": "D(1,2007,1143,2049,1108,2158,1180,2115,1216)"
+							},
+							{
+								"content": "食べ物",
+								"span": {
+									"offset": 52,
+									"length": 3
+								},
+								"confidence": 0.994,
+								"source": "D(1,2064,1097,2244,955,2353,1026,2173,1168)"
+							},
+							{
+								"content": "は",
+								"span": {
+									"offset": 55,
+									"length": 1
+								},
+								"confidence": 0.998,
+								"source": "D(1,2253,949,2304,909,2412,979,2361,1020)"
+							},
+							{
+								"content": "猫",
+								"span": {
+									"offset": 56,
+									"length": 1
+								},
+								"confidence": 0.922,
+								"source": "D(1,2307,906,2380,849,2488,920,2415,977)"
+							},
+							{
+								"content": "にとって",
+								"span": {
+									"offset": 57,
+									"length": 4
+								},
+								"confidence": 0.936,
+								"source": "D(1,2390,841,2540,729,2642,803,2497,912)"
+							},
+							{
+								"content": "毒",
+								"span": {
+									"offset": 61,
+									"length": 1
+								},
+								"confidence": 0.964,
+								"source": "D(1,2548,723,2605,680,2705,755,2650,796)"
+							},
+							{
+								"content": "なので",
+								"span": {
+									"offset": 62,
+									"length": 3
+								},
+								"confidence": 0.978,
+								"source": "D(1,2605,680,2746,574,2841,652,2705,755)"
+							},
+							{
+								"content": "食",
+								"span": {
+									"offset": 66,
+									"length": 1
+								},
+								"confidence": 0.949,
+								"source": "D(1,1844,1442,1908,1391,2000,1462,1934,1515)"
+							},
+							{
+								"content": "べ",
+								"span": {
+									"offset": 67,
+									"length": 1
+								},
+								"confidence": 0.862,
+								"source": "D(1,1905,1394,1970,1343,2062,1413,1997,1465)"
+							},
+							{
+								"content": "カス",
+								"span": {
+									"offset": 68,
+									"length": 2
+								},
+								"confidence": 0.253,
+								"source": "D(1,1970,1343,2079,1256,2173,1324,2062,1413)"
+							},
+							{
+								"content": "や",
+								"span": {
+									"offset": 70,
+									"length": 1
+								},
+								"confidence": 0.052,
+								"source": "D(1,2085,1251,2136,1211,2231,1278,2179,1319)"
+							},
+							{
+								"content": "ゴミ",
+								"span": {
+									"offset": 71,
+									"length": 2
+								},
+								"confidence": 0.394,
+								"source": "D(1,2153,1197,2258,1115,2354,1181,2248,1264)"
+							},
+							{
+								"content": "の",
+								"span": {
+									"offset": 73,
+									"length": 1
+								},
+								"confidence": 0.982,
+								"source": "D(1,2270,1106,2319,1068,2414,1134,2366,1172)"
+							},
+							{
+								"content": "放置",
+								"span": {
+									"offset": 74,
+									"length": 2
+								},
+								"confidence": 0.996,
+								"source": "D(1,2322,1066,2440,974,2534,1040,2417,1132)"
+							},
+							{
+								"content": "は",
+								"span": {
+									"offset": 76,
+									"length": 1
+								},
+								"confidence": 0.997,
+								"source": "D(1,2448,969,2496,931,2590,997,2542,1035)"
+							},
+							{
+								"content": "ご",
+								"span": {
+									"offset": 77,
+									"length": 1
+								},
+								"confidence": 0.987,
+								"source": "D(1,2511,919,2548,892,2641,958,2605,985)"
+							},
+							{
+								"content": "遠慮",
+								"span": {
+									"offset": 78,
+									"length": 2
+								},
+								"confidence": 0.918,
+								"source": "D(1,2545,894,2654,811,2746,878,2638,960)"
+							},
+							{
+								"content": "くだ",
+								"span": {
+									"offset": 80,
+									"length": 2
+								},
+								"confidence": 0.987,
+								"source": "D(1,2662,805,2743,744,2832,813,2753,873)"
+							},
+							{
+								"content": "さい",
+								"span": {
+									"offset": 82,
+									"length": 2
+								},
+								"confidence": 0.996,
+								"source": "D(1,2742,745,2822,684,2910,754,2831,814)"
+							},
+							{
+								"content": "!",
+								"span": {
+									"offset": 84,
+									"length": 1
+								},
+								"confidence": 0.999,
+								"source": "D(1,2833,676,2861,655,2947,725,2920,746)"
+							},
+							{
+								"content": "宿泊",
+								"span": {
+									"offset": 87,
+									"length": 2
+								},
+								"confidence": 0.946,
+								"source": "D(1,1984,1515,2137,1391,2226,1460,2073,1586)"
+							},
+							{
+								"content": "者",
+								"span": {
+									"offset": 89,
+									"length": 1
+								},
+								"confidence": 0.987,
+								"source": "D(1,2146,1384,2210,1332,2299,1401,2235,1453)"
+							},
+							{
+								"content": "様",
+								"span": {
+									"offset": 90,
+									"length": 1
+								},
+								"confidence": 0.968,
+								"source": "D(1,2214,1329,2290,1268,2378,1336,2303,1397)"
+							},
+							{
+								"content": "以外",
+								"span": {
+									"offset": 91,
+									"length": 2
+								},
+								"confidence": 0.979,
+								"source": "D(1,2295,1263,2414,1169,2501,1236,2384,1331)"
+							},
+							{
+								"content": "の",
+								"span": {
+									"offset": 93,
+									"length": 1
+								},
+								"confidence": 0.997,
+								"source": "D(1,2420,1164,2464,1129,2551,1196,2507,1231)"
+							},
+							{
+								"content": "お",
+								"span": {
+									"offset": 94,
+									"length": 1
+								},
+								"confidence": 0.983,
+								"source": "D(1,2475,1119,2521,1083,2607,1150,2562,1187)"
+							},
+							{
+								"content": "席",
+								"span": {
+									"offset": 95,
+									"length": 1
+								},
+								"confidence": 0.96,
+								"source": "D(1,2517,1086,2574,1041,2660,1107,2603,1153)"
+							},
+							{
+								"content": "の",
+								"span": {
+									"offset": 96,
+									"length": 1
+								},
+								"confidence": 0.997,
+								"source": "D(1,2580,1036,2623,1002,2708,1069,2665,1103)"
+							},
+							{
+								"content": "ご",
+								"span": {
+									"offset": 97,
+									"length": 1
+								},
+								"confidence": 0.994,
+								"source": "D(1,2633,994,2675,961,2759,1028,2718,1061)"
+							},
+							{
+								"content": "利用",
+								"span": {
+									"offset": 98,
+									"length": 2
+								},
+								"confidence": 0.988,
+								"source": "D(1,2678,959,2785,874,2867,940,2761,1026)"
+							},
+							{
+								"content": "は",
+								"span": {
+									"offset": 100,
+									"length": 1
+								},
+								"confidence": 0.999,
+								"source": "D(1,2798,864,2853,821,2933,887,2880,930)"
+							},
+							{
+								"content": "フロント",
+								"span": {
+									"offset": 102,
+									"length": 4
+								},
+								"confidence": 0.922,
+								"source": "D(1,2105,1604,2301,1442,2385,1515,2189,1675)"
+							},
+							{
+								"content": "で",
+								"span": {
+									"offset": 106,
+									"length": 1
+								},
+								"confidence": 0.943,
+								"source": "D(1,2299,1444,2346,1405,2430,1478,2383,1516)"
+							},
+							{
+								"content": "の",
+								"span": {
+									"offset": 107,
+									"length": 1
+								},
+								"confidence": 0.992,
+								"source": "D(1,2346,1405,2393,1366,2477,1440,2430,1478)"
+							},
+							{
+								"content": "ご",
+								"span": {
+									"offset": 108,
+									"length": 1
+								},
+								"confidence": 0.984,
+								"source": "D(1,2409,1353,2447,1322,2531,1395,2492,1427)"
+							},
+							{
+								"content": "注文",
+								"span": {
+									"offset": 109,
+									"length": 2
+								},
+								"confidence": 0.971,
+								"source": "D(1,2450,1319,2558,1230,2641,1303,2533,1393)"
+							},
+							{
+								"content": "を",
+								"span": {
+									"offset": 111,
+									"length": 1
+								},
+								"confidence": 0.999,
+								"source": "D(1,2563,1225,2612,1186,2695,1259,2647,1299)"
+							},
+							{
+								"content": "先に",
+								"span": {
+									"offset": 112,
+									"length": 2
+								},
+								"confidence": 0.989,
+								"source": "D(1,2617,1181,2719,1096,2804,1169,2701,1254)"
+							},
+							{
+								"content": "お願い",
+								"span": {
+									"offset": 114,
+									"length": 3
+								},
+								"confidence": 0.98,
+								"source": "D(1,2725,1092,2888,956,2973,1027,2809,1164)"
+							},
+							{
+								"content": "し",
+								"span": {
+									"offset": 117,
+									"length": 1
+								},
+								"confidence": 0.992,
+								"source": "D(1,2899,947,2927,923,3013,994,2985,1018)"
+							},
+							{
+								"content": "ます",
+								"span": {
+									"offset": 118,
+									"length": 2
+								},
+								"confidence": 0.996,
+								"source": "D(1,2932,920,3012,852,3099,922,3017,990)"
+							},
+							{
+								"content": "白い",
+								"span": {
+									"offset": 122,
+									"length": 2
+								},
+								"confidence": 0.206,
+								"source": "D(1,1902,2085,2058,1966,2181,2070,2020,2186)"
+							},
+							{
+								"content": "よく",
+								"span": {
+									"offset": 124,
+									"length": 2
+								},
+								"confidence": 0.83,
+								"source": "D(1,2064,1961,2191,1865,2316,1969,2188,2065)"
+							},
+							{
+								"content": "鳴く",
+								"span": {
+									"offset": 126,
+									"length": 2
+								},
+								"confidence": 0.982,
+								"source": "D(1,2191,1865,2341,1746,2469,1851,2316,1969)"
+							},
+							{
+								"content": "猫",
+								"span": {
+									"offset": 128,
+									"length": 1
+								},
+								"confidence": 0.988,
+								"source": "D(1,2351,1738,2460,1656,2581,1760,2479,1842)"
+							},
+							{
+								"content": "が",
+								"span": {
+									"offset": 129,
+									"length": 1
+								},
+								"confidence": 0.994,
+								"source": "D(1,2468,1650,2546,1589,2664,1692,2588,1754)"
+							},
+							{
+								"content": "チビ",
+								"span": {
+									"offset": 130,
+									"length": 2
+								},
+								"confidence": 0.825,
+								"source": "D(1,2550,1586,2699,1466,2816,1575,2668,1689)"
+							},
+							{
+								"content": "で",
+								"span": {
+									"offset": 132,
+									"length": 1
+								},
+								"confidence": 0.727,
+								"source": "D(1,2693,1471,2753,1424,2871,1534,2810,1580)"
+							},
+							{
+								"content": "ずっと",
+								"span": {
+									"offset": 133,
+									"length": 3
+								},
+								"confidence": 0.953,
+								"source": "D(1,2781,1403,2899,1312,3021,1420,2900,1512)"
+							},
+							{
+								"content": "寝",
+								"span": {
+									"offset": 136,
+									"length": 1
+								},
+								"confidence": 0.997,
+								"source": "D(1,2901,1310,2984,1244,3106,1351,3023,1418)"
+							},
+							{
+								"content": "てる",
+								"span": {
+									"offset": 137,
+									"length": 2
+								},
+								"confidence": 0.99,
+								"source": "D(1,2988,1241,3085,1167,3207,1265,3110,1347)"
+							},
+							{
+								"content": "猫",
+								"span": {
+									"offset": 139,
+									"length": 1
+								},
+								"confidence": 0.997,
+								"source": "D(1,3106,1150,3199,1075,3319,1172,3228,1248)"
+							},
+							{
+								"content": "が",
+								"span": {
+									"offset": 140,
+									"length": 1
+								},
+								"confidence": 0.994,
+								"source": "D(1,3203,1072,3276,1015,3394,1110,3323,1169)"
+							},
+							{
+								"content": "たぬき",
+								"span": {
+									"offset": 141,
+									"length": 3
+								},
+								"confidence": 0.978,
+								"source": "D(1,3283,1010,3452,872,3567,969,3401,1105)"
+							},
+							{
+								"content": "です",
+								"span": {
+									"offset": 144,
+									"length": 2
+								},
+								"confidence": 0.947,
+								"source": "D(1,3456,869,3542,802,3656,899,3572,966)"
+							},
+							{
+								"content": "CHIBI",
+								"span": {
+									"offset": 147,
+									"length": 5
+								},
+								"confidence": 0.772,
+								"source": "D(1,2620,1737,2837,1541,2908,1598,2691,1794)"
+							},
+							{
+								"content": "TANUKI",
+								"span": {
+									"offset": 153,
+									"length": 6
+								},
+								"confidence": 0.526,
+								"source": "D(1,3370,1174,3571,983,3642,1039,3441,1227)"
+							}
+						],
+						"lines": [
+							{
+								"content": "NOTICE!",
+								"source": "D(1,1599,757,2318,333,2439,471,1703,916)",
+								"span": {
+									"offset": 2,
+									"length": 7
+								}
+							},
+							{
+								"content": "テラス席は地域猫にちも利用します",
+								"source": "D(1,1567,1122,2543,440,2615,507,1631,1204)",
+								"span": {
+									"offset": 11,
+									"length": 16
+								}
+							},
+							{
+								"content": "アレルギー等の方はご注意ください。",
+								"source": "D(1,1701,1199,2579,557,2664,626,1772,1293)",
+								"span": {
+									"offset": 28,
+									"length": 17
+								}
+							},
+							{
+								"content": "また、人間の食べ物は猫にとって毒なので",
+								"source": "D(1,1713,1377,2758,573,2841,652,1792,1465)",
+								"span": {
+									"offset": 46,
+									"length": 19
+								}
+							},
+							{
+								"content": "食べカスやゴミの放置はご遠慮ください!",
+								"source": "D(1,1843,1440,2876,654,2947,725,1913,1515)",
+								"span": {
+									"offset": 66,
+									"length": 19
+								}
+							},
+							{
+								"content": "宿泊者様以外のお席のご利用は",
+								"source": "D(1,1984,1515,2865,820,2934,889,2053,1586)",
+								"span": {
+									"offset": 87,
+									"length": 14
+								}
+							},
+							{
+								"content": "フロントでのご注文を先にお願いします",
+								"source": "D(1,2105,1604,3029,852,3099,924,2175,1676)",
+								"span": {
+									"offset": 102,
+									"length": 18
+								}
+							},
+							{
+								"content": "白いよく鳴く猫がチビでずっと寝てる猫がたぬきです",
+								"source": "D(1,1902,2085,3565,802,3656,914,2004,2187)",
+								"span": {
+									"offset": 122,
+									"length": 24
+								}
+							},
+							{
+								"content": "CHIBI",
+								"source": "D(1,2620,1737,2848,1541,2908,1599,2681,1795)",
+								"span": {
+									"offset": 147,
+									"length": 5
+								}
+							},
+							{
+								"content": "TANUKI",
+								"source": "D(1,3370,1172,3581,982,3642,1039,3430,1228)",
+								"span": {
+									"offset": 153,
+									"length": 6
+								}
+							}
+						]
+					}
+				],
+				"paragraphs": [
+					{
+						"role": "title",
+						"content": "NOTICE!",
+						"source": "D(1,1599,757,2341,309,2439,471,1697,920)",
+						"span": {
+							"offset": 0,
+							"length": 9
+						}
+					},
+					{
+						"content": "テラス席は地域猫にちも利用します アレルギー等の方はご注意ください。 また、人間の食べ物は猫にとって毒なので 食べカスやゴミの放置はご遠慮ください!",
+						"source": "D(1,1536,1145,2630,310,2947,725,1853,1561)",
+						"span": {
+							"offset": 11,
+							"length": 74
+						}
+					},
+					{
+						"content": "宿泊者様以外のお席のご利用は フロントでのご注文を先にお願いします",
+						"source": "D(1,1984,1515,2959,746,3111,939,2135,1707)",
+						"span": {
+							"offset": 87,
+							"length": 33
+						}
+					},
+					{
+						"content": "白いよく鳴く猫がチビでずっと寝てる猫がたぬきです CHIBI TANUKI",
+						"source": "D(1,1902,2085,3568,800,3724,1002,2057,2287)",
+						"span": {
+							"offset": 122,
+							"length": 37
+						}
+					}
+				],
+				"sections": [
+					{
+						"span": {
+							"offset": 0,
+							"length": 159
+						},
+						"elements": [
+							"/paragraphs/0",
+							"/paragraphs/1",
+							"/paragraphs/2",
+							"/paragraphs/3"
+						]
+					}
+				],
+				"analyzerId": "prebuilt-layout",
+				"mimeType": "image/jpeg"
+			}
+		]
+	},
+	"usage": {
+		"documentPagesStandard": 1
+	}
+}
